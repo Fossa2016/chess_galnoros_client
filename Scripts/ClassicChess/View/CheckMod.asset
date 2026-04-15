@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79f0394de02db4d4f8850d5049087b11, type: 3}
+  m_Name: CheckMod
+  m_EditorClassIdentifier: 
+  MaterialCell: {fileID: 2100000, guid: dd2517cf00a4c4c46b2309a04ab1dc8c, type: 2}
+  MaterialParticles: {fileID: 2100000, guid: 5e35e214f787f2341a134314346990ec, type: 2}
+  LightColour: {r: 1, g: 0.24242005, b: 0, a: 0}
+  StartLifeTime: 1
+  StartSpeed: 2
+  Use3D: 1
+  Size3D: {x: 1, y: 1, z: 1}
+  RateOverTime: 200
+  NoiseStrength: 0.3
+  Duration: 2
+  StartSize: 0

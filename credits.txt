@@ -1,0 +1,11 @@
+Sound: "Button Click 04"
+Author: Vilkas_Sound
+License: CC BY 4.0
+
+Sound: "wooden object set on table 6"
+Author: youandbiscuitme
+License: CC BY 3.0
+
+Sound: “Large wooden door open close” by Garuda1982
+Source: Freesound.org
+License: Creative Commons Attribution 4.0 (CC BY 4.0)

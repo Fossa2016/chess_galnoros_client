@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5b2dd5f0ed44e042befbcc8d1f3f464, type: 3}
+  m_Name: BlackTheme
+  m_EditorClassIdentifier: 
+  Default: {fileID: 2100000, guid: efc67ab935881614d80d9c3f9827ae50, type: 2}
+  ValidMove: {fileID: 2100000, guid: feb2eb8ebd0d70444a7b6350c41dda40, type: 2}
+  ValidAttack: {fileID: 2100000, guid: 05ad0a7ad53a5364dbc5ac93b5feda7a, type: 2}
+  MaterialMoveParticiple: {fileID: 2100000, guid: ec50be9664d02bd479648f9a43edd582, type: 2}
+  MaterialAttackParticiple: {fileID: 2100000, guid: 5e35e214f787f2341a134314346990ec, type: 2}
+  AttackColourCellLight: {r: 1, g: 0, b: 0, a: 0}
+  MoveColourCellLight: {r: 0, g: 0.5294118, b: 1, a: 0}
